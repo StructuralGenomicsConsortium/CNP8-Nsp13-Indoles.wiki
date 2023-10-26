@@ -2,6 +2,6 @@ The molecules of interest come from a recent publication in Antiviral Research j
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP8-Nsp13-Indoles/blob/main/Wiki%20Files/Figure1.jpeg)
 
-The 6 molecules were tested against SARS-CoV-2 nsp13 in unwindase and ATPase assays. Results showed the molecules inhibit nsp13 in the low uM range and no citoxicity was observed in Vero E6 cells.
+The 6 molecules were tested against SARS-CoV-2 nsp13 in unwindase and ATPase assays. Results showed the molecules inhibit nsp13 in the low μM range and no citoxicity was observed in Vero E6 cells.
 
 Part of our evaluation of potential hits involve biophysical assays, such as SPR. For this reason, two of the molecules were selected for synthesis and further evaluation.
