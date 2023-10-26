@@ -1,0 +1,1 @@
+SARS-CoV-2 nsp13 is a target part of READDI-AViDD efforts to develop broad spectrum anti-virals. This project arose from a recently publication from Costi and Tramontano "https://www.sciencedirect.com/science/article/pii/S0166354223001754" which describe a chemical motif with interesting nsp13 inhibition.
