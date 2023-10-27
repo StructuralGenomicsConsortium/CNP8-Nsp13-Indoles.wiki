@@ -11,3 +11,6 @@ The synthesis for __1c__ begins with the reaction of indole-3-carbaldehyde with 
   <img src="https://github.com/StructuralGenomicsConsortium/CNP8-Nsp13-Indoles/blob/main/Wiki%20Files/Figure3.jpeg" />
 </p>
 
+
+The synthesis of __1b__ begins with a N-arylation of indole-3-carbaldehyde with 1-fluoroiodobenzene, assisted by copper. The next steps are similar to the route above (figure below).
+
