@@ -4,6 +4,8 @@
 
 [[The Story So Far]]
 
+[[Rules of Participation]]
+
 
 ### Structure-Activity Relationships
 
