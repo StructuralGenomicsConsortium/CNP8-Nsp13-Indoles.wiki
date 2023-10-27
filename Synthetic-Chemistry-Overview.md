@@ -7,5 +7,7 @@ The molecules selected for synthesis were __1b__ and __1c__ (figure below)
 The synthesis for __1c__ begins with the reaction of indole-3-carbaldehyde with benzyl bromide, in the presence of base, followed by a aldol reaction with acetone. The next step is the Claisen-Schmidt condensation with sodium ethoxide and lastly, alkaline ester hydrolysis (figure below).
 
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP8-Nsp13-Indoles/blob/main/Wiki%20Files/Figure3.jpeg)
+<p align="center">
+  <img src="https://github.com/StructuralGenomicsConsortium/CNP8-Nsp13-Indoles/blob/main/Wiki%20Files/Figure3.jpeg" />
+</p>
 
