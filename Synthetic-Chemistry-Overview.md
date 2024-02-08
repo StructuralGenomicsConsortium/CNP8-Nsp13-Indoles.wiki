@@ -20,5 +20,4 @@ The synthesis of __1b__ begins with a N-arylation of indole-3-carbaldehyde with 
   <img src="https://github.com/StructuralGenomicsConsortium/CNP8-Nsp13-Indoles/blob/main/Wiki%20Files/Figure4.jpeg" />
 </p>
 
-
-
+Challenges related to the purification of these molecules is described in [Issue 1](https://github.com/StructuralGenomicsConsortium/CNP8-Nsp13-Indoles/issues/1).
