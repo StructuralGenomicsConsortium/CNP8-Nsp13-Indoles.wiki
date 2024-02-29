@@ -57,4 +57,4 @@ RA-0003628 will also be tested on antiviral assay and kinetic solubility.
 
 ## What's next?
 
-We are finalising collecting data on these molecules.
+We are finalising collecting data on these molecules. A live master file of data can be found [here](https://docs.google.com/spreadsheets/d/1XUI_maRO3sGX61NeH360kIq9Av49OEUXgxxUFsq8Vzo/edit?usp=sharing).
